@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Damage Report Form</title>
+</head>
+<body>
+  <h2>Report Equipment Damage Sanixperts</h2>
+  <form id="damageForm" method="POST" enctype="multipart/form-data" action="/submit">
+    <label for="photo">Upload a Photo:</label><br>
+    <input type="file" name="photo" accept="image/*" required><br><br>
+
+    <label for="comment">Describe the Damage:</label><br>
+    <textarea name="comment" rows="4" cols="40" required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
